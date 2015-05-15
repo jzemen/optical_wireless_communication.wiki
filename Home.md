@@ -1,3 +1,12 @@
+# Motivation
+### Photophone
+
+http://en.wikipedia.org/wiki/Photophone
+
+###Volcanic Earthquake Timing Using Wireless Sensor Networks
+
+http://www.cse.msu.edu/~glxing/docs/ipsn01-liu.pdf
+
 # Project strategy
 
 This project has several levels of complexity and is motivated by an ongoing applied research [1,2]. The project is split in two complementary strands (emitter and receiver) so you will collaborate closely with another pair of students.
